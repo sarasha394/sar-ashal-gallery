@@ -233,6 +233,64 @@
           "title": "orders · ar · 390"
         }
       ]
+    },
+    {
+      "id": "order-details--current-screen-before-redesign--v0",
+      "screen": "Order Details",
+      "task": "Current screen (before redesign)",
+      "version": "v0",
+      "date": "2026-12-17",
+      "note": "The order details screen as it is today on the design branch (17/12/2026), before any change: several steps, a cancelled order, and the same order as the owner, Lina (roles A+C) and Omar (role B). Demo data only.",
+      "images": [
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-ordered-en-390.png",
+          "title": "od0 ordered · en · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-ordered-ar-390.png",
+          "title": "od0 ordered · ar · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-ordered-en-1280.png",
+          "title": "od0 ordered · en · 1280"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-ordered-ar-1280.png",
+          "title": "od0 ordered · ar · 1280"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-new-pickup-ar-390.png",
+          "title": "od0 new pickup · ar · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-shipped-with-items-ar-390.png",
+          "title": "od0 shipped with items · ar · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-ready-record-delivery-en-390.png",
+          "title": "od0 ready record delivery · en · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-delivered-en-390.png",
+          "title": "od0 delivered · en · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-cancelled-ar-390.png",
+          "title": "od0 cancelled · ar · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-lina-o-2-ar-390.png",
+          "title": "od0 lina o 2 · ar · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-omar-o-2-en-390.png",
+          "title": "od0 omar o 2 · en · 390"
+        },
+        {
+          "path": "img/order-details--current-screen-before-redesign--v0/od0-omar-o-1-ar-390.png",
+          "title": "od0 omar o 1 · ar · 390"
+        }
+      ]
     }
   ]
 }
