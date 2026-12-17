@@ -59,7 +59,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font
 </header>
 <main id="main">
       <section id="orders--redesign--v2">
-        <h2>Orders · Redesign</h2>
+        <h2>Orders · Redesign · v2</h2>
         <div class="meta"><span class="tag">v2</span><span>2026-12-17</span><span>12 pictures</span></div>
         <p class="note">Refinements after the first review, commit db943ba (17/12/2026): shorter navy header on the phone, a fade with an arrow on the step filters while more are hidden (gone at the end), calmer demo banner, wider step column in the laptop table. Home shown to confirm it is unchanged apart from the demo-only banner.</p>
         <div class="grid">
@@ -90,7 +90,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font
         </div>
       </section>
       <section id="orders--redesign--v1">
-        <h2>Orders · Redesign</h2>
+        <h2>Orders · Redesign · v1</h2>
         <div class="meta"><span class="tag">v1</span><span>2026-12-17</span><span>12 pictures</span></div>
         <p class="note">Orders screen redesign on the design branch, commit 046a86f (17/12/2026): phone 360/390, laptop 1280, the shared order card, search, load more and the list states.</p>
         <div class="grid">
@@ -145,7 +145,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font
     let n = 0;
     $('main').innerHTML = shown.length ? shown.map((s) => `
       <section id="${esc(s.id)}">
-        <h2>${esc(s.screen)} · ${esc(s.task)}</h2>
+        <h2>${esc(s.screen)} · ${esc(s.task)} · ${esc(s.version)}</h2>
         <div class="meta"><span class="tag">${esc(s.version)}</span><span>${esc(s.date)}</span><span>${s.images.length} pictures</span></div>
         ${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
         <div class="grid">${s.images.map((i) => `
