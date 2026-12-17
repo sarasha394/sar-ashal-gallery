@@ -957,6 +957,56 @@
           "title": "cc1 en role owner customer · 390"
         }
       ]
+    },
+    {
+      "id": "customers--concept-before-code--v2",
+      "screen": "Customers",
+      "task": "Concept (before code)",
+      "version": "v2",
+      "date": "2026-12-17",
+      "note": "تعديلات نصية فقط على v1، بطلب Karim: «من طلبات تم تسليمها»، «Due when pending orders are delivered»، «Can be used for another order». الصور العشر هي الصفحات التي تظهر فيها هذه النصوص فقط؛ باقي صور v1 لم تتغير.",
+      "images": [
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-ar-customer-debt-credit-1024.png",
+          "title": "cc2 ar customer debt credit · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-ar-customer-debt-credit-390.png",
+          "title": "cc2 ar customer debt credit · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-ar-role-lina-customer-390.png",
+          "title": "cc2 ar role lina customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-ar-role-omar-customer-390.png",
+          "title": "cc2 ar role omar customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-ar-role-owner-customer-390.png",
+          "title": "cc2 ar role owner customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-en-customer-debt-credit-1024.png",
+          "title": "cc2 en customer debt credit · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-en-customer-debt-credit-390.png",
+          "title": "cc2 en customer debt credit · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-en-role-lina-customer-390.png",
+          "title": "cc2 en role lina customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-en-role-omar-customer-390.png",
+          "title": "cc2 en role omar customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v2/cc2-en-role-owner-customer-390.png",
+          "title": "cc2 en role owner customer · 390"
+        }
+      ]
     }
   ]
 }
