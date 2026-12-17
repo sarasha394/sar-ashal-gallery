@@ -117,6 +117,80 @@
           "title": "home · en · 390"
         }
       ]
+    },
+    {
+      "id": "orders--redesign--v3",
+      "screen": "Orders",
+      "task": "Redesign",
+      "version": "v3",
+      "date": "2026-12-17",
+      "note": "Last two fixes before approval, commit 96a1f91 (17/12/2026): a round arrow at each edge of the step filters where more are hidden (start, middle and end shown in Arabic and English), none when all fit; the demo banner is back to its earlier look on Home and the other screens, calmer on the orders list only. Compare Home with v2.",
+      "images": [
+        {
+          "path": "img/orders--redesign--v3/v3-orders-ar-390.png",
+          "title": "orders · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-orders-en-390.png",
+          "title": "orders · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-orders-ar-1024.png",
+          "title": "orders · ar · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-orders-en-1024.png",
+          "title": "orders · en · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-filters-start-en-390.png",
+          "title": "filters start · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-filters-middle-en-390.png",
+          "title": "filters middle · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-filters-end-en-390.png",
+          "title": "filters end · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-filters-start-ar-390.png",
+          "title": "filters start · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-filters-middle-ar-390.png",
+          "title": "filters middle · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-filters-end-ar-390.png",
+          "title": "filters end · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-home-ar-390.png",
+          "title": "home · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-home-en-390.png",
+          "title": "home · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-home-ar-1024.png",
+          "title": "home · ar · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-home-en-1024.png",
+          "title": "home · en · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-orders-all-en-1024.png",
+          "title": "orders all · en · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v3/v3-orders-all-ar-1024.png",
+          "title": "orders all · ar · 1024"
+        }
+      ]
     }
   ]
 }
