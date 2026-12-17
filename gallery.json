@@ -389,6 +389,64 @@
           "title": "odc en role omar · 390"
         }
       ]
+    },
+    {
+      "id": "order-details--concept-before-code--v2",
+      "screen": "Order Details",
+      "task": "Concept (before code)",
+      "version": "v2",
+      "date": "2026-12-17",
+      "note": "v2 adds the owner's own 'Money of this order' card (owner only), under the price breakdown: every money line with its date and method, 'Void this line' on later payments, voided lines struck through with their reason, the 'Record a payment' form when something is still owed, and the refund or keep choice on a cancelled order with money paid. Total, paid and left to pay stay only in the summary card. Lina and Omar are unchanged from v1.",
+      "images": [
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-ar-owner-delivered-390.png",
+          "title": "odc2 ar owner delivered · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-ar-owner-delivered-1024.png",
+          "title": "odc2 ar owner delivered · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-en-owner-delivered-390.png",
+          "title": "odc2 en owner delivered · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-en-owner-delivered-1024.png",
+          "title": "odc2 en owner delivered · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-ar-owner-before-delivery-390.png",
+          "title": "odc2 ar owner before delivery · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-ar-owner-before-delivery-1024.png",
+          "title": "odc2 ar owner before delivery · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-en-owner-before-delivery-390.png",
+          "title": "odc2 en owner before delivery · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-en-owner-before-delivery-1024.png",
+          "title": "odc2 en owner before delivery · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-ar-owner-cancelled-paid-390.png",
+          "title": "odc2 ar owner cancelled paid · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-ar-owner-cancelled-paid-1024.png",
+          "title": "odc2 ar owner cancelled paid · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-en-owner-cancelled-paid-390.png",
+          "title": "odc2 en owner cancelled paid · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v2/odc2-en-owner-cancelled-paid-1024.png",
+          "title": "odc2 en owner cancelled paid · 1024"
+        }
+      ]
     }
   ]
 }
