@@ -755,6 +755,208 @@
           "title": "cb lina list · en · 1024"
         }
       ]
+    },
+    {
+      "id": "customers--concept-before-code--v1",
+      "screen": "Customers",
+      "task": "Concept (before code)",
+      "version": "v1",
+      "date": "2026-12-17",
+      "note": "صور ثابتة على إطار التطبيق الحقيقي، ببيانات تجريبية مختلَقة. لم يُكتب أي كود. هاتف 390 وكمبيوتر 1024، بالعربية والإنكليزية: القائمة (عادية، بحث، بحث بلا نتائج، مؤرشفون، بلا رقم)، صفحة زبون (دين ورصيد، بلا رقم، مؤرشف مع تأكيد الحذف)، نموذج جديد، تعديل مع رقم مكرر، وصلاحيات المالكة ولينا وعمر.",
+      "images": [
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-customer-archived-delete-1024.png",
+          "title": "cc1 ar customer archived delete · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-customer-archived-delete-390.png",
+          "title": "cc1 ar customer archived delete · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-customer-debt-credit-1024.png",
+          "title": "cc1 ar customer debt credit · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-customer-debt-credit-390.png",
+          "title": "cc1 ar customer debt credit · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-customer-no-phone-1024.png",
+          "title": "cc1 ar customer no phone · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-customer-no-phone-390.png",
+          "title": "cc1 ar customer no phone · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-form-edit-duplicate-1024.png",
+          "title": "cc1 ar form edit duplicate · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-form-edit-duplicate-390.png",
+          "title": "cc1 ar form edit duplicate · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-form-new-1024.png",
+          "title": "cc1 ar form new · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-form-new-390.png",
+          "title": "cc1 ar form new · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-1024.png",
+          "title": "cc1 ar list · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-390.png",
+          "title": "cc1 ar list · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-archived-1024.png",
+          "title": "cc1 ar list archived · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-archived-390.png",
+          "title": "cc1 ar list archived · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-no-phone-1024.png",
+          "title": "cc1 ar list no phone · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-no-phone-390.png",
+          "title": "cc1 ar list no phone · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-search-1024.png",
+          "title": "cc1 ar list search · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-search-390.png",
+          "title": "cc1 ar list search · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-search-empty-1024.png",
+          "title": "cc1 ar list search empty · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-list-search-empty-390.png",
+          "title": "cc1 ar list search empty · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-role-lina-customer-390.png",
+          "title": "cc1 ar role lina customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-role-omar-customer-390.png",
+          "title": "cc1 ar role omar customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-role-omar-list-390.png",
+          "title": "cc1 ar role omar list · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-ar-role-owner-customer-390.png",
+          "title": "cc1 ar role owner customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-customer-archived-delete-1024.png",
+          "title": "cc1 en customer archived delete · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-customer-archived-delete-390.png",
+          "title": "cc1 en customer archived delete · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-customer-debt-credit-1024.png",
+          "title": "cc1 en customer debt credit · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-customer-debt-credit-390.png",
+          "title": "cc1 en customer debt credit · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-customer-no-phone-1024.png",
+          "title": "cc1 en customer no phone · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-customer-no-phone-390.png",
+          "title": "cc1 en customer no phone · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-form-edit-duplicate-1024.png",
+          "title": "cc1 en form edit duplicate · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-form-edit-duplicate-390.png",
+          "title": "cc1 en form edit duplicate · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-form-new-1024.png",
+          "title": "cc1 en form new · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-form-new-390.png",
+          "title": "cc1 en form new · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-1024.png",
+          "title": "cc1 en list · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-390.png",
+          "title": "cc1 en list · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-archived-1024.png",
+          "title": "cc1 en list archived · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-archived-390.png",
+          "title": "cc1 en list archived · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-no-phone-1024.png",
+          "title": "cc1 en list no phone · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-no-phone-390.png",
+          "title": "cc1 en list no phone · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-search-1024.png",
+          "title": "cc1 en list search · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-search-390.png",
+          "title": "cc1 en list search · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-search-empty-1024.png",
+          "title": "cc1 en list search empty · 1024"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-list-search-empty-390.png",
+          "title": "cc1 en list search empty · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-role-lina-customer-390.png",
+          "title": "cc1 en role lina customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-role-omar-customer-390.png",
+          "title": "cc1 en role omar customer · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-role-omar-list-390.png",
+          "title": "cc1 en role omar list · 390"
+        },
+        {
+          "path": "img/customers--concept-before-code--v1/cc1-en-role-owner-customer-390.png",
+          "title": "cc1 en role owner customer · 390"
+        }
+      ]
     }
   ]
 }
