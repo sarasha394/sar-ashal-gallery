@@ -1007,6 +1007,44 @@
           "title": "cc2 en role owner customer · 390"
         }
       ]
+    },
+    {
+      "id": "orders-filters-demo-banner--before-after-not-committed--v1",
+      "screen": "Orders filters + Demo banner",
+      "task": "Before / After (not committed)",
+      "version": "v1",
+      "date": "2026-12-17",
+      "note": "الصور السبع للمراجعة في مكان واحد: 1 قبل (آخر الشريط بالإنكليزي)، 2 بعد (الفلتر الطويل على سطرين)، 3 بعد (آخر الشريط بالإنكليزي)، 4 قبل (آخر الشريط بالعربي)، 5 بعد (آخر الشريط بالعربي)، 6 قبل (الرئيسية مع شريط Demo القديم)، 7 بعد (الرئيسية مع شريط Demo الخفيف). هاتف 390.",
+      "images": [
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/1-before-en-end.png",
+          "title": "1 before en end"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/2-after-en-long-filter.png",
+          "title": "2 after en long filter"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/3-after-en-end.png",
+          "title": "3 after en end"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/4-before-ar-end.png",
+          "title": "4 before ar end"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/5-after-ar-end.png",
+          "title": "5 after ar end"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/6-before-ar-home.png",
+          "title": "6 before ar home"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v1/7-after-ar-home.png",
+          "title": "7 after ar home"
+        }
+      ]
     }
   ]
 }
