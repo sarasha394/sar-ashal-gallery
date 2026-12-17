@@ -59,6 +59,64 @@
           "title": "loadmore · ar · 360"
         }
       ]
+    },
+    {
+      "id": "orders--redesign--v2",
+      "screen": "Orders",
+      "task": "Redesign",
+      "version": "v2",
+      "date": "2026-12-17",
+      "note": "Refinements after the first review, commit db943ba (17/12/2026): shorter navy header on the phone, a fade with an arrow on the step filters while more are hidden (gone at the end), calmer demo banner, wider step column in the laptop table. Home shown to confirm it is unchanged apart from the demo-only banner.",
+      "images": [
+        {
+          "path": "img/orders--redesign--v2/v2-orders-ar-390.png",
+          "title": "orders · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-en-390.png",
+          "title": "orders · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-ar-1024.png",
+          "title": "orders · ar · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-en-1024.png",
+          "title": "orders · en · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-filters-end-ar-390.png",
+          "title": "orders filters end · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-filters-end-en-390.png",
+          "title": "orders filters end · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-all-ar-390.png",
+          "title": "orders all · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-all-en-390.png",
+          "title": "orders all · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-all-ar-1024.png",
+          "title": "orders all · ar · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-orders-all-en-1024.png",
+          "title": "orders all · en · 1024"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-home-ar-390.png",
+          "title": "home · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v2/v2-home-en-390.png",
+          "title": "home · en · 390"
+        }
+      ]
     }
   ]
 }
