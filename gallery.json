@@ -681,6 +681,80 @@
           "title": "odi owner out record delivery · en · 390"
         }
       ]
+    },
+    {
+      "id": "customers--current-screen-before-redesign--v0",
+      "screen": "Customers",
+      "task": "Current screen (before redesign)",
+      "version": "v0",
+      "date": "2026-12-17",
+      "note": "The customers screens as they are today (commit 25890d0), made-up demo data only: list, search, archived, customer page with debt and credit, notes, new customer with the duplicate-phone warning; owner, Lina and Omar.",
+      "images": [
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-list-ar-390.png",
+          "title": "cb owner list · ar · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-list-en-390.png",
+          "title": "cb owner list · en · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-list-ar-1024.png",
+          "title": "cb owner list · ar · 1024"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-list-en-1024.png",
+          "title": "cb owner list · en · 1024"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-search-ar-390.png",
+          "title": "cb owner search · ar · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-archived-en-390.png",
+          "title": "cb owner archived · en · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-detail-debt-credit-ar-390.png",
+          "title": "cb owner detail debt credit · ar · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-detail-debt-credit-en-390.png",
+          "title": "cb owner detail debt credit · en · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-detail-debt-credit-ar-1024.png",
+          "title": "cb owner detail debt credit · ar · 1024"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-detail-notes-en-390.png",
+          "title": "cb owner detail notes · en · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-new-duplicate-ar-390.png",
+          "title": "cb owner new duplicate · ar · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-owner-new-en-1024.png",
+          "title": "cb owner new · en · 1024"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-lina-detail-debt-credit-ar-390.png",
+          "title": "cb lina detail debt credit · ar · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-omar-detail-debt-credit-en-390.png",
+          "title": "cb omar detail debt credit · en · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-omar-list-ar-390.png",
+          "title": "cb omar list · ar · 390"
+        },
+        {
+          "path": "img/customers--current-screen-before-redesign--v0/cb-lina-list-en-1024.png",
+          "title": "cb lina list · en · 1024"
+        }
+      ]
     }
   ]
 }
