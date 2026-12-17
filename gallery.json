@@ -291,6 +291,104 @@
           "title": "od0 omar o 1 · ar · 390"
         }
       ]
+    },
+    {
+      "id": "order-details--concept-before-code--v1",
+      "screen": "Order Details",
+      "task": "Concept (before code)",
+      "version": "v1",
+      "date": "2026-12-17",
+      "note": "Concept of the redesigned order details screen, built on the real app frame (same fonts, colours, navy band and bottom bar) with made-up demo data. Not app code. Phone 390 and laptop 1024 in Arabic and English: a normal order, step 1 with the GSH form, step 7 with Record delivery open, a cancelled order, and the same order #2 as the owner (Sara), Lina (A+C) and Omar (B).",
+      "images": [
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-normal-390.png",
+          "title": "odc ar normal · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-normal-1024.png",
+          "title": "odc ar normal · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-normal-390.png",
+          "title": "odc en normal · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-normal-1024.png",
+          "title": "odc en normal · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-stage1-gsh-390.png",
+          "title": "odc ar stage1 gsh · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-stage1-gsh-1024.png",
+          "title": "odc ar stage1 gsh · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-stage1-gsh-390.png",
+          "title": "odc en stage1 gsh · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-stage1-gsh-1024.png",
+          "title": "odc en stage1 gsh · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-stage7-record-delivery-390.png",
+          "title": "odc ar stage7 record delivery · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-stage7-record-delivery-1024.png",
+          "title": "odc ar stage7 record delivery · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-stage7-record-delivery-390.png",
+          "title": "odc en stage7 record delivery · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-stage7-record-delivery-1024.png",
+          "title": "odc en stage7 record delivery · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-cancelled-390.png",
+          "title": "odc ar cancelled · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-cancelled-1024.png",
+          "title": "odc ar cancelled · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-cancelled-390.png",
+          "title": "odc en cancelled · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-cancelled-1024.png",
+          "title": "odc en cancelled · 1024"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-role-owner-390.png",
+          "title": "odc ar role owner · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-role-lina-390.png",
+          "title": "odc ar role lina · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-ar-role-omar-390.png",
+          "title": "odc ar role omar · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-role-owner-390.png",
+          "title": "odc en role owner · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-role-lina-390.png",
+          "title": "odc en role lina · 390"
+        },
+        {
+          "path": "img/order-details--concept-before-code--v1/odc-en-role-omar-390.png",
+          "title": "odc en role omar · 390"
+        }
+      ]
     }
   ]
 }
