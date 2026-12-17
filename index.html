@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAR ASHAL design gallery</title>
+<meta name="claude:search" content="A gallery of SAR ASHAL app screenshots and design concepts for review, grouped by screen, task and version. Click a picture to see it full size, zoom to actual pixels and step through the set. Works on phones and laptops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f7fa,#0c1b27);--card:light-dark(#fff,#122636);--ink:light-dark(#0e2a40,#e8eef3);--soft:light-dark(#4a6478,#9fb3c3);--line:light-dark(#d5e0e8,#24415a);--navy:#173d5b;--teal:#09b8b5;--pink:#f02c83}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Cairo,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--navy);color:#fff;position:relative;padding:28px 16px 64px}
+header .in,main{max-width:1240px;margin:0 auto}
+header h1{margin:0;font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:800}
+header p{margin:8px 0 0;color:#d7e3ec;max-width:60ch}
+header svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:44px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.bar button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:600 15px Cairo,sans-serif;cursor:pointer}
+.bar button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff}
+button:focus-visible,a:focus-visible,figure button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+main{padding:8px 16px 64px}
+section{margin-top:36px}
+section h2{margin:0;font-size:26px;line-height:1.2;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;color:var(--soft);font-size:14px;margin-top:4px}
+.tag{display:inline-flex;align-items:center;gap:6px;background:light-dark(#e6f7f7,#123b3e);color:light-dark(#006b69,#7fe0dd);font-weight:700;border-radius:999px;padding:1px 10px}
+.note{margin:6px 0 0;color:var(--soft);max-width:75ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:16px;margin-top:16px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+figure button{all:unset;cursor:zoom-in;display:block;aspect-ratio:4/5;background:light-dark(#eef3f7,#0f2231);overflow:hidden}
+figure img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+figure img.wide{object-fit:contain;object-position:center}
+figcaption{padding:10px 12px 12px;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+figcaption small{display:block;color:var(--soft);font-weight:400;font-size:13px}
+.empty{color:var(--soft);margin-top:24px}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#071520;color:#fff}
+dialog::backdrop{background:#071520}
+.top{position:sticky;top:0;display:flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(7,21,32,.92);z-index:1}
+.top b{flex:1;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top button{min-width:44px;min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font:700 15px Cairo,sans-serif;cursor:pointer;padding:0 12px}
+.view{height:calc(100dvh - 60px);overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:12px}
+.view img{max-width:100%;height:auto;display:block;cursor:zoom-in;border-radius:6px}
+.view.actual img{max-width:none;cursor:zoom-out}
+footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="in">
+    <h1>SAR ASHAL design gallery</h1>
+    <p>Screens and design concepts for review, newest first. The data in the pictures is made-up demo data.</p>
+    <p dir="rtl" lang="ar">معرض تصاميم SAR ASHAL للمراجعة، الأحدث أولًا.</p>
+    <div class="bar" id="bar" role="group" aria-label="Show screens"></div>
+  </div>
+  <svg aria-hidden="true" viewBox="0 0 400 44" preserveAspectRatio="none"><path d="M0 18 C 110 42, 210 0, 300 13 S 380 28, 400 11 V44 H0 Z" fill="var(--bg)"/><path d="M0 18 C 110 42, 210 0, 300 13 S 380 28, 400 11" fill="none" stroke="#09b8b5" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M0 28 C 120 48, 220 11, 310 23 S 384 35, 400 22" fill="none" stroke="#f02c83" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+</header>
+<main id="main"><p class="empty">Loading the gallery…</p></main>
+<footer id="foot"></footer>
+<dialog id="box" aria-label="Picture">
+  <div class="top">
+    <button id="prev" aria-label="Previous picture">‹</button>
+    <b id="name"></b>
+    <button id="zoom">Actual size</button>
+    <button id="next" aria-label="Next picture">›</button>
+    <button id="close" aria-label="Close">✕</button>
+  </div>
+  <div class="view" id="view"><img id="big" alt=""></div>
+</dialog>
+<script>
+{
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  let data = { sections: [] }, screen = 'All', flat = [], at = 0;
+
+  function render() {
+    const screens = ['All', ...new Set(data.sections.map((s) => s.screen))];
+    $('bar').innerHTML = screens.map((s) => `<button type="button" aria-pressed="${s === screen}" data-s="${esc(s)}">${esc(s)}</button>`).join('');
+    const shown = data.sections.filter((s) => screen === 'All' || s.screen === screen).slice().reverse();
+    flat = shown.flatMap((s) => s.images.map((i) => ({ ...i, where: `${s.screen} · ${s.task} · ${s.version}` })));
+    let n = 0;
+    $('main').innerHTML = shown.length ? shown.map((s) => `
+      <section id="${esc(s.id)}">
+        <h2>${esc(s.screen)} · ${esc(s.task)}</h2>
+        <div class="meta"><span class="tag">${esc(s.version)}</span><span>${esc(s.date)}</span><span>${s.images.length} pictures</span></div>
+        ${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
+        <div class="grid">${s.images.map((i) => `
+          <figure><button type="button" data-i="${n++}" aria-label="Open ${esc(i.title)}"><img src="${esc(i.path)}" alt="${esc(i.title)}" loading="lazy"></button>
+          <figcaption>${esc(i.title)}<small>${esc(i.path.split('/').pop())}</small></figcaption></figure>`).join('')}
+        </div>
+      </section>`).join('') : '<p class="empty">No pictures yet.</p>';
+    $('foot').textContent = `Last updated ${data.updated ?? ''}.`;
+  }
+
+  function open(i) {
+    at = (i + flat.length) % flat.length;
+    const p = flat[at];
+    $('big').src = p.path;
+    $('big').alt = p.title;
+    $('name').textContent = `${p.title} · ${p.where} (${at + 1}/${flat.length})`;
+    $('view').classList.remove('actual');
+    $('zoom').textContent = 'Actual size';
+    $('view').scrollTo(0, 0);
+    if (!$('box').open) $('box').showModal();
+  }
+  const zoom = () => {
+    const on = $('view').classList.toggle('actual');
+    $('zoom').textContent = on ? 'Fit' : 'Actual size';
+  };
+
+  $('bar').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { screen = b.dataset.s; render(); } });
+  $('main').addEventListener('click', (e) => { const b = e.target.closest('button[data-i]'); if (b) open(Number(b.dataset.i)); });
+  $('main').addEventListener('load', (e) => { const im = e.target; if (im.tagName === 'IMG' && im.naturalWidth > im.naturalHeight) im.classList.add('wide'); }, true);
+  $('prev').onclick = () => open(at - 1);
+  $('next').onclick = () => open(at + 1);
+  $('close').onclick = () => $('box').close();
+  $('zoom').onclick = zoom;
+  $('big').onclick = zoom;
+  $('box').addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') open(at + 1);
+    if (e.key === 'ArrowLeft') open(at - 1);
+  });
+
+  fetch('gallery.json')
+    .then((r) => r.json())
+    .then((d) => {
+      data = d;
+      render();
+      if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    })
+    .catch(() => { $('main').innerHTML = '<p class="empty">The gallery list could not be loaded. Reload the page.</p>'; });
+}
+</script>
+</body>
+</html>

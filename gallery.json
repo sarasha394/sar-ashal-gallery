@@ -1,0 +1,64 @@
+{
+  "title": "SAR ASHAL · design gallery",
+  "updated": "2026-12-17",
+  "sections": [
+    {
+      "id": "orders--redesign--v1",
+      "screen": "Orders",
+      "task": "Redesign",
+      "version": "v1",
+      "date": "2026-12-17",
+      "note": "Orders screen redesign on the design branch, commit 046a86f (17/12/2026): phone 360/390, laptop 1280, the shared order card, search, load more and the list states.",
+      "images": [
+        {
+          "path": "img/orders--redesign--v1/v1-orders-ar-360.png",
+          "title": "orders · ar · 360"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-orders-en-390.png",
+          "title": "orders · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-orders-all-ar-desktop.png",
+          "title": "orders all · ar · desktop"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-orders-all-en-desktop.png",
+          "title": "orders all · en · desktop"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-customer-card-ar-360.png",
+          "title": "customer card · ar · 360"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-shein-card-en-390.png",
+          "title": "shein card · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-search-phone-en-360.png",
+          "title": "search phone · en · 360"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-state-loading-ar-360.png",
+          "title": "state loading · ar · 360"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-state-empty-en-360.png",
+          "title": "state empty · en · 360"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-state-noresults-ar-390.png",
+          "title": "state noresults · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-state-error-en-390.png",
+          "title": "state error · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v1/v1-loadmore-ar-360.png",
+          "title": "loadmore · ar · 360"
+        }
+      ]
+    }
+  ]
+}
