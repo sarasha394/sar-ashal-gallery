@@ -191,6 +191,48 @@
           "title": "orders all · ar · 1024"
         }
       ]
+    },
+    {
+      "id": "orders--redesign--v4",
+      "screen": "Orders",
+      "task": "Redesign",
+      "version": "v4",
+      "date": "2026-12-17",
+      "note": "End of the step filters in English at 390px, commit 51c4cdc (17/12/2026): the long filter cut by the edge is hidden whole, Delivered stays whole beside the back arrow. Start, middle and end in English and Arabic to check nothing else moved; compare with v3.",
+      "images": [
+        {
+          "path": "img/orders--redesign--v4/v4-filters-end-en-390.png",
+          "title": "filters end · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-filters-middle-en-390.png",
+          "title": "filters middle · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-filters-start-en-390.png",
+          "title": "filters start · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-filters-end-ar-390.png",
+          "title": "filters end · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-filters-middle-ar-390.png",
+          "title": "filters middle · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-filters-start-ar-390.png",
+          "title": "filters start · ar · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-orders-en-390.png",
+          "title": "orders · en · 390"
+        },
+        {
+          "path": "img/orders--redesign--v4/v4-orders-ar-390.png",
+          "title": "orders · ar · 390"
+        }
+      ]
     }
   ]
 }
