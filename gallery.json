@@ -1045,6 +1045,40 @@
           "title": "7 after ar home"
         }
       ]
+    },
+    {
+      "id": "orders-filters-demo-banner--before-after-not-committed--v2",
+      "screen": "Orders filters + Demo banner",
+      "task": "Before / After (not committed)",
+      "version": "v2",
+      "date": "2026-12-17",
+      "note": "شريط Demo أخف عموديًا: خط 11px، سطر واحد بالعربية والإنكليزية حتى على هاتف 360، ارتفاعه 21px (كان 40px للشريط الأصلي و45px لنسخة v1). 1 الأصلي، 2 نسخة v1، 3–6 الجديد.",
+      "images": [
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/1-before-ar-390-home.png",
+          "title": "1 before ar 390 home"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/2-previous-after-ar-390-home.png",
+          "title": "2 previous after ar 390 home"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/3-new-ar-390-home.png",
+          "title": "3 new ar 390 home"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/4-new-en-390-home.png",
+          "title": "4 new en 390 home"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/5-new-ar-360-home.png",
+          "title": "5 new ar 360 home"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/6-new-en-1024-home.png",
+          "title": "6 new en 1024 home"
+        }
+      ]
     }
   ]
 }
