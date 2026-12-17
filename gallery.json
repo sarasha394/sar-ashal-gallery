@@ -447,6 +447,240 @@
           "title": "odc2 en owner cancelled paid · 1024"
         }
       ]
+    },
+    {
+      "id": "order-details--implementation--v1",
+      "screen": "Order Details",
+      "task": "Implementation",
+      "version": "v1",
+      "date": "2026-12-17",
+      "note": "Real app after the redesign (commit 25890d0, branch design). Owner, Lina (A+C) and Omar (B); phone 390 and computer 1024; Arabic and English. Made-up demo data only.",
+      "images": [
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-delivered-ar-1024.png",
+          "title": "odi lina delivered · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-delivered-ar-390.png",
+          "title": "odi lina delivered · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-delivered-en-1024.png",
+          "title": "odi lina delivered · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-delivered-en-390.png",
+          "title": "odi lina delivered · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-ordered-ar-1024.png",
+          "title": "odi lina ordered · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-ordered-ar-390.png",
+          "title": "odi lina ordered · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-ordered-en-1024.png",
+          "title": "odi lina ordered · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-ordered-en-390.png",
+          "title": "odi lina ordered · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-out-record-delivery-ar-1024.png",
+          "title": "odi lina out record delivery · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-out-record-delivery-ar-390.png",
+          "title": "odi lina out record delivery · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-out-record-delivery-en-1024.png",
+          "title": "odi lina out record delivery · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-lina-out-record-delivery-en-390.png",
+          "title": "odi lina out record delivery · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-delivered-ar-1024.png",
+          "title": "odi omar delivered · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-delivered-ar-390.png",
+          "title": "odi omar delivered · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-delivered-en-1024.png",
+          "title": "odi omar delivered · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-delivered-en-390.png",
+          "title": "odi omar delivered · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-ordered-ar-1024.png",
+          "title": "odi omar ordered · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-ordered-ar-390.png",
+          "title": "odi omar ordered · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-ordered-en-1024.png",
+          "title": "odi omar ordered · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-ordered-en-390.png",
+          "title": "odi omar ordered · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-out-record-delivery-ar-1024.png",
+          "title": "odi omar out record delivery · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-out-record-delivery-ar-390.png",
+          "title": "odi omar out record delivery · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-out-record-delivery-en-1024.png",
+          "title": "odi omar out record delivery · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-omar-out-record-delivery-en-390.png",
+          "title": "odi omar out record delivery · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-arrived-message-ar-1024.png",
+          "title": "odi owner arrived message · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-arrived-message-ar-390.png",
+          "title": "odi owner arrived message · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-arrived-message-en-1024.png",
+          "title": "odi owner arrived message · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-arrived-message-en-390.png",
+          "title": "odi owner arrived message · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-nothing-paid-ar-1024.png",
+          "title": "odi owner cancelled nothing paid · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-nothing-paid-ar-390.png",
+          "title": "odi owner cancelled nothing paid · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-nothing-paid-en-1024.png",
+          "title": "odi owner cancelled nothing paid · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-nothing-paid-en-390.png",
+          "title": "odi owner cancelled nothing paid · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-paid-ar-1024.png",
+          "title": "odi owner cancelled paid · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-paid-ar-390.png",
+          "title": "odi owner cancelled paid · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-paid-en-1024.png",
+          "title": "odi owner cancelled paid · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-cancelled-paid-en-390.png",
+          "title": "odi owner cancelled paid · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-delivered-money-ar-1024.png",
+          "title": "odi owner delivered money · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-delivered-money-ar-390.png",
+          "title": "odi owner delivered money · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-delivered-money-en-1024.png",
+          "title": "odi owner delivered money · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-delivered-money-en-390.png",
+          "title": "odi owner delivered money · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-linked-ar-1024.png",
+          "title": "odi owner new gsh linked · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-linked-ar-390.png",
+          "title": "odi owner new gsh linked · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-linked-en-1024.png",
+          "title": "odi owner new gsh linked · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-linked-en-390.png",
+          "title": "odi owner new gsh linked · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-open-ar-1024.png",
+          "title": "odi owner new gsh open · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-open-ar-390.png",
+          "title": "odi owner new gsh open · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-open-en-1024.png",
+          "title": "odi owner new gsh open · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-new-gsh-open-en-390.png",
+          "title": "odi owner new gsh open · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-ordered-ar-1024.png",
+          "title": "odi owner ordered · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-ordered-ar-390.png",
+          "title": "odi owner ordered · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-ordered-en-1024.png",
+          "title": "odi owner ordered · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-ordered-en-390.png",
+          "title": "odi owner ordered · en · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-out-record-delivery-ar-1024.png",
+          "title": "odi owner out record delivery · ar · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-out-record-delivery-ar-390.png",
+          "title": "odi owner out record delivery · ar · 390"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-out-record-delivery-en-1024.png",
+          "title": "odi owner out record delivery · en · 1024"
+        },
+        {
+          "path": "img/order-details--implementation--v1/odi-owner-out-record-delivery-en-390.png",
+          "title": "odi owner out record delivery · en · 390"
+        }
+      ]
     }
   ]
 }
