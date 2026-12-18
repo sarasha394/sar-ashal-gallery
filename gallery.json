@@ -1,6 +1,6 @@
 {
   "title": "SAR ASHAL · design gallery",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sections": [
     {
       "id": "orders--redesign--v1",
@@ -1077,6 +1077,36 @@
         {
           "path": "img/orders-filters-demo-banner--before-after-not-committed--v2/6-new-en-1024-home.png",
           "title": "6 new en 1024 home"
+        }
+      ]
+    },
+    {
+      "id": "orders-filters-demo-banner--before-after-not-committed--v3",
+      "screen": "Orders filters + Demo banner",
+      "task": "Before / After (not committed)",
+      "version": "v3",
+      "date": "2026-12-18",
+      "note": "الصور الناقصة من v2، الشريط الجديد نفسه (21px، خط 11px، سطر واحد، مقيس في كل صورة): 1–4 شاشة Orders كاملة الشاشة الأولى، عربي وإنكليزي على 360 و390؛ 5 الرئيسية بالإنكليزية على 360. الطلبات تبدأ عند 326px من أعلى الشاشة، والطلبات التجريبية الثلاثة ظاهرة كاملة فوق الشريط السفلي.",
+      "images": [
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v3/1-new-ar-360-orders.png",
+          "title": "1 new ar 360 orders"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v3/2-new-ar-390-orders.png",
+          "title": "2 new ar 390 orders"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v3/3-new-en-360-orders.png",
+          "title": "3 new en 360 orders"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v3/4-new-en-390-orders.png",
+          "title": "4 new en 390 orders"
+        },
+        {
+          "path": "img/orders-filters-demo-banner--before-after-not-committed--v3/5-new-en-360-home.png",
+          "title": "5 new en 360 home"
         }
       ]
     }
