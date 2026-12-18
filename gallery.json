@@ -1109,6 +1109,40 @@
           "title": "5 new en 360 home"
         }
       ]
+    },
+    {
+      "id": "home--access-level-label-not-committed--v1",
+      "screen": "Home",
+      "task": "Access level label (not committed)",
+      "version": "v1",
+      "date": "2026-12-18",
+      "note": "الصياغة الأولى: «صلاحيتك: المالك / موظف» و\"Your permission: Owner / Staff\". 1–4 المالكة Sara (عربي وإنكليزي، 390 و360)، 5–6 الموظفة Lina (390). العربية معتمدة؛ الإنكليزية استُبدلت في v2.",
+      "images": [
+        {
+          "path": "img/home--access-level-label-not-committed--v1/1-owner-ar-390-home.png",
+          "title": "1 owner ar 390 home"
+        },
+        {
+          "path": "img/home--access-level-label-not-committed--v1/2-owner-en-390-home.png",
+          "title": "2 owner en 390 home"
+        },
+        {
+          "path": "img/home--access-level-label-not-committed--v1/3-owner-ar-360-home.png",
+          "title": "3 owner ar 360 home"
+        },
+        {
+          "path": "img/home--access-level-label-not-committed--v1/4-owner-en-360-home.png",
+          "title": "4 owner en 360 home"
+        },
+        {
+          "path": "img/home--access-level-label-not-committed--v1/5-staff-ar-390-home.png",
+          "title": "5 staff ar 390 home"
+        },
+        {
+          "path": "img/home--access-level-label-not-committed--v1/6-staff-en-390-home.png",
+          "title": "6 staff en 390 home"
+        }
+      ]
     }
   ]
 }
