@@ -1997,6 +1997,112 @@
           "title": "after en 390 team"
         }
       ]
+    },
+    {
+      "id": "remaining-screens-redesign--roles-check-not-committed--v1",
+      "screen": "Remaining screens redesign",
+      "task": "Roles check (not committed)",
+      "version": "v1",
+      "date": "2026-12-18",
+      "note": "نفس الشاشات بحساب عمر (موظف، الدور B: قراءة فقط) وحساب لينا (موظفة، A وC مع صلاحية الإعدادات)، عربي وإنكليزي على 390. الاسم: <الشخص>-<اللغة>-<العرض>-<الشاشة>.",
+      "images": [
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-ar-390-customer.png",
+          "title": "lina ar 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-ar-390-customers.png",
+          "title": "lina ar 390 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-ar-390-gsh-detail.png",
+          "title": "lina ar 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-ar-390-gsh.png",
+          "title": "lina ar 390 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-ar-390-more.png",
+          "title": "lina ar 390 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-ar-390-shein-accounts.png",
+          "title": "lina ar 390 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-en-390-customer.png",
+          "title": "lina en 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-en-390-customers.png",
+          "title": "lina en 390 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-en-390-gsh-detail.png",
+          "title": "lina en 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-en-390-gsh.png",
+          "title": "lina en 390 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-en-390-more.png",
+          "title": "lina en 390 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/lina-en-390-shein-accounts.png",
+          "title": "lina en 390 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-ar-390-customer.png",
+          "title": "omar ar 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-ar-390-customers.png",
+          "title": "omar ar 390 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-ar-390-gsh-detail.png",
+          "title": "omar ar 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-ar-390-gsh.png",
+          "title": "omar ar 390 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-ar-390-more.png",
+          "title": "omar ar 390 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-ar-390-shein-accounts.png",
+          "title": "omar ar 390 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-customer.png",
+          "title": "omar en 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-customers.png",
+          "title": "omar en 390 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-gsh-detail.png",
+          "title": "omar en 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-gsh.png",
+          "title": "omar en 390 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-more.png",
+          "title": "omar en 390 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-shein-accounts.png",
+          "title": "omar en 390 shein accounts"
+        }
+      ]
     }
   ]
 }
