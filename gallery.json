@@ -1177,6 +1177,416 @@
           "title": "6 staff en 390 home"
         }
       ]
+    },
+    {
+      "id": "remaining-screens-redesign--before-current-screens--v0",
+      "screen": "Remaining screens redesign",
+      "task": "Before (current screens)",
+      "version": "v0",
+      "date": "2026-12-18",
+      "note": "الشاشات المتبقية كما هي قبل إعادة التصميم (19/12/2026، الليل): الدخول، الزبائن، Shein، المزيد وما يتفرّع منه. عربي وإنكليزي على 360 و390، صفحة كاملة. الاسم: before-<اللغة>-<العرض>-<الشاشة>.",
+      "images": [
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-account.png",
+          "title": "before ar 360 account"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-couriers.png",
+          "title": "before ar 360 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-customer-new.png",
+          "title": "before ar 360 customer new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-customer.png",
+          "title": "before ar 360 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-customers.png",
+          "title": "before ar 360 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-delivery.png",
+          "title": "before ar 360 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-email.png",
+          "title": "before ar 360 email"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-finance.png",
+          "title": "before ar 360 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-gsh-detail.png",
+          "title": "before ar 360 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-gsh-new.png",
+          "title": "before ar 360 gsh new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-gsh.png",
+          "title": "before ar 360 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-import.png",
+          "title": "before ar 360 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-login.png",
+          "title": "before ar 360 login"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-manifest.png",
+          "title": "before ar 360 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-manifests.png",
+          "title": "before ar 360 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-more.png",
+          "title": "before ar 360 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-outbox.png",
+          "title": "before ar 360 outbox"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-problems.png",
+          "title": "before ar 360 problems"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-ready.png",
+          "title": "before ar 360 ready"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-regions.png",
+          "title": "before ar 360 regions"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-review.png",
+          "title": "before ar 360 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-shein-accounts.png",
+          "title": "before ar 360 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-shein-receipts.png",
+          "title": "before ar 360 shein receipts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-subscription.png",
+          "title": "before ar 360 subscription"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-360-team.png",
+          "title": "before ar 360 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-account.png",
+          "title": "before ar 390 account"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-couriers.png",
+          "title": "before ar 390 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-customer-new.png",
+          "title": "before ar 390 customer new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-customer.png",
+          "title": "before ar 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-customers.png",
+          "title": "before ar 390 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-delivery.png",
+          "title": "before ar 390 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-email.png",
+          "title": "before ar 390 email"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-finance.png",
+          "title": "before ar 390 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-gsh-detail.png",
+          "title": "before ar 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-gsh-new.png",
+          "title": "before ar 390 gsh new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-gsh.png",
+          "title": "before ar 390 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-import.png",
+          "title": "before ar 390 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-login.png",
+          "title": "before ar 390 login"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-manifest.png",
+          "title": "before ar 390 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-manifests.png",
+          "title": "before ar 390 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-more.png",
+          "title": "before ar 390 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-outbox.png",
+          "title": "before ar 390 outbox"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-problems.png",
+          "title": "before ar 390 problems"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-ready.png",
+          "title": "before ar 390 ready"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-regions.png",
+          "title": "before ar 390 regions"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-review.png",
+          "title": "before ar 390 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-shein-accounts.png",
+          "title": "before ar 390 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-shein-receipts.png",
+          "title": "before ar 390 shein receipts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-subscription.png",
+          "title": "before ar 390 subscription"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-ar-390-team.png",
+          "title": "before ar 390 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-account.png",
+          "title": "before en 360 account"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-couriers.png",
+          "title": "before en 360 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-customer-new.png",
+          "title": "before en 360 customer new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-customer.png",
+          "title": "before en 360 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-customers.png",
+          "title": "before en 360 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-delivery.png",
+          "title": "before en 360 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-email.png",
+          "title": "before en 360 email"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-finance.png",
+          "title": "before en 360 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-gsh-detail.png",
+          "title": "before en 360 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-gsh-new.png",
+          "title": "before en 360 gsh new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-gsh.png",
+          "title": "before en 360 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-import.png",
+          "title": "before en 360 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-login.png",
+          "title": "before en 360 login"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-manifest.png",
+          "title": "before en 360 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-manifests.png",
+          "title": "before en 360 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-more.png",
+          "title": "before en 360 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-outbox.png",
+          "title": "before en 360 outbox"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-problems.png",
+          "title": "before en 360 problems"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-ready.png",
+          "title": "before en 360 ready"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-regions.png",
+          "title": "before en 360 regions"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-review.png",
+          "title": "before en 360 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-shein-accounts.png",
+          "title": "before en 360 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-shein-receipts.png",
+          "title": "before en 360 shein receipts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-subscription.png",
+          "title": "before en 360 subscription"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-360-team.png",
+          "title": "before en 360 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-account.png",
+          "title": "before en 390 account"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-couriers.png",
+          "title": "before en 390 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-customer-new.png",
+          "title": "before en 390 customer new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-customer.png",
+          "title": "before en 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-customers.png",
+          "title": "before en 390 customers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-delivery.png",
+          "title": "before en 390 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-email.png",
+          "title": "before en 390 email"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-finance.png",
+          "title": "before en 390 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-gsh-detail.png",
+          "title": "before en 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-gsh-new.png",
+          "title": "before en 390 gsh new"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-gsh.png",
+          "title": "before en 390 gsh"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-import.png",
+          "title": "before en 390 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-login.png",
+          "title": "before en 390 login"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-manifest.png",
+          "title": "before en 390 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-manifests.png",
+          "title": "before en 390 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-more.png",
+          "title": "before en 390 more"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-outbox.png",
+          "title": "before en 390 outbox"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-problems.png",
+          "title": "before en 390 problems"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-ready.png",
+          "title": "before en 390 ready"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-regions.png",
+          "title": "before en 390 regions"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-review.png",
+          "title": "before en 390 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-shein-accounts.png",
+          "title": "before en 390 shein accounts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-shein-receipts.png",
+          "title": "before en 390 shein receipts"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-subscription.png",
+          "title": "before en 390 subscription"
+        },
+        {
+          "path": "img/remaining-screens-redesign--before-current-screens--v0/before-en-390-team.png",
+          "title": "before en 390 team"
+        }
+      ]
     }
   ]
 }
