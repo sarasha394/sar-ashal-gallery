@@ -1,6 +1,6 @@
 {
   "title": "SAR ASHAL · design gallery",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sections": [
     {
       "id": "orders--redesign--v1",
@@ -2101,6 +2101,336 @@
         {
           "path": "img/remaining-screens-redesign--roles-check-not-committed--v1/omar-en-390-shein-accounts.png",
           "title": "omar en 390 shein accounts"
+        }
+      ]
+    },
+    {
+      "id": "remaining-screens-redesign--after-inner-parts-finished-not-committed--2",
+      "screen": "Remaining screens redesign",
+      "task": "After — inner parts finished (not committed)",
+      "version": "2",
+      "date": "2026-12-19",
+      "note": "Karim's decisions 19/12: navy band kept on Shein and More; red delete/cancel (incl. Order Details cancel and photo delete); calm Archive; inner parts restyled: GSH Completeness, money sub-screens, delivery, manifests and warehouse, team rows, WhatsApp import, review emails. 20 screens × ar/en × 360/390. Earlier sections unchanged.",
+      "images": [
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-balances.png",
+          "title": "after ar 360 balances"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-courier-form.png",
+          "title": "after ar 360 courier form"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-courier-statement.png",
+          "title": "after ar 360 courier statement"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-couriers.png",
+          "title": "after ar 360 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-customer.png",
+          "title": "after ar 360 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-delivery.png",
+          "title": "after ar 360 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-expenses.png",
+          "title": "after ar 360 expenses"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-finance.png",
+          "title": "after ar 360 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-gift-cards.png",
+          "title": "after ar 360 gift cards"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-gsh-detail.png",
+          "title": "after ar 360 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-import.png",
+          "title": "after ar 360 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-manifest.png",
+          "title": "after ar 360 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-manifests.png",
+          "title": "after ar 360 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-month.png",
+          "title": "after ar 360 month"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-order.png",
+          "title": "after ar 360 order"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-review.png",
+          "title": "after ar 360 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-sort.png",
+          "title": "after ar 360 sort"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-staff-pay.png",
+          "title": "after ar 360 staff pay"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-team.png",
+          "title": "after ar 360 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-360-warehouse.png",
+          "title": "after ar 360 warehouse"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-balances.png",
+          "title": "after ar 390 balances"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-courier-form.png",
+          "title": "after ar 390 courier form"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-courier-statement.png",
+          "title": "after ar 390 courier statement"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-couriers.png",
+          "title": "after ar 390 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-customer.png",
+          "title": "after ar 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-delivery.png",
+          "title": "after ar 390 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-expenses.png",
+          "title": "after ar 390 expenses"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-finance.png",
+          "title": "after ar 390 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-gift-cards.png",
+          "title": "after ar 390 gift cards"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-gsh-detail.png",
+          "title": "after ar 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-import.png",
+          "title": "after ar 390 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-manifest.png",
+          "title": "after ar 390 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-manifests.png",
+          "title": "after ar 390 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-month.png",
+          "title": "after ar 390 month"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-order.png",
+          "title": "after ar 390 order"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-review.png",
+          "title": "after ar 390 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-sort.png",
+          "title": "after ar 390 sort"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-staff-pay.png",
+          "title": "after ar 390 staff pay"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-team.png",
+          "title": "after ar 390 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-ar-390-warehouse.png",
+          "title": "after ar 390 warehouse"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-balances.png",
+          "title": "after en 360 balances"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-courier-form.png",
+          "title": "after en 360 courier form"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-courier-statement.png",
+          "title": "after en 360 courier statement"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-couriers.png",
+          "title": "after en 360 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-customer.png",
+          "title": "after en 360 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-delivery.png",
+          "title": "after en 360 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-expenses.png",
+          "title": "after en 360 expenses"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-finance.png",
+          "title": "after en 360 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-gift-cards.png",
+          "title": "after en 360 gift cards"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-gsh-detail.png",
+          "title": "after en 360 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-import.png",
+          "title": "after en 360 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-manifest.png",
+          "title": "after en 360 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-manifests.png",
+          "title": "after en 360 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-month.png",
+          "title": "after en 360 month"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-order.png",
+          "title": "after en 360 order"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-review.png",
+          "title": "after en 360 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-sort.png",
+          "title": "after en 360 sort"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-staff-pay.png",
+          "title": "after en 360 staff pay"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-team.png",
+          "title": "after en 360 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-360-warehouse.png",
+          "title": "after en 360 warehouse"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-balances.png",
+          "title": "after en 390 balances"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-courier-form.png",
+          "title": "after en 390 courier form"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-courier-statement.png",
+          "title": "after en 390 courier statement"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-couriers.png",
+          "title": "after en 390 couriers"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-customer.png",
+          "title": "after en 390 customer"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-delivery.png",
+          "title": "after en 390 delivery"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-expenses.png",
+          "title": "after en 390 expenses"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-finance.png",
+          "title": "after en 390 finance"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-gift-cards.png",
+          "title": "after en 390 gift cards"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-gsh-detail.png",
+          "title": "after en 390 gsh detail"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-import.png",
+          "title": "after en 390 import"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-manifest.png",
+          "title": "after en 390 manifest"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-manifests.png",
+          "title": "after en 390 manifests"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-month.png",
+          "title": "after en 390 month"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-order.png",
+          "title": "after en 390 order"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-review.png",
+          "title": "after en 390 review"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-sort.png",
+          "title": "after en 390 sort"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-staff-pay.png",
+          "title": "after en 390 staff pay"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-team.png",
+          "title": "after en 390 team"
+        },
+        {
+          "path": "img/remaining-screens-redesign--after-inner-parts-finished-not-committed--2/after-en-390-warehouse.png",
+          "title": "after en 390 warehouse"
         }
       ]
     }
