@@ -2507,6 +2507,80 @@
           "title": "before en 390 regions"
         }
       ]
+    },
+    {
+      "id": "delete-buttons-in-red--after-red-colour-only-not-committed--1",
+      "screen": "Delete buttons in red",
+      "task": "After — red, colour only (not committed)",
+      "version": "1",
+      "date": "2026-12-19",
+      "note": "Same routes, languages and widths. Colour only: no change in design, behaviour, confirmations or permissions.",
+      "images": [
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-360-admin-security.png",
+          "title": "after ar 360 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-360-admin-tenant.png",
+          "title": "after ar 360 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-360-order-new.png",
+          "title": "after ar 360 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-360-regions.png",
+          "title": "after ar 360 regions"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-390-admin-security.png",
+          "title": "after ar 390 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-390-admin-tenant.png",
+          "title": "after ar 390 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-390-order-new.png",
+          "title": "after ar 390 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-ar-390-regions.png",
+          "title": "after ar 390 regions"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-360-admin-security.png",
+          "title": "after en 360 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-360-admin-tenant.png",
+          "title": "after en 360 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-360-order-new.png",
+          "title": "after en 360 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-360-regions.png",
+          "title": "after en 360 regions"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-390-admin-security.png",
+          "title": "after en 390 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-390-admin-tenant.png",
+          "title": "after en 390 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-390-order-new.png",
+          "title": "after en 390 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-red-colour-only-not-committed--1/after-en-390-regions.png",
+          "title": "after en 390 regions"
+        }
+      ]
     }
   ]
 }
