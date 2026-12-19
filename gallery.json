@@ -2433,6 +2433,80 @@
           "title": "after en 390 warehouse"
         }
       ]
+    },
+    {
+      "id": "delete-buttons-in-red--before-turquoise-delete-buttons--0",
+      "screen": "Delete buttons in red",
+      "task": "Before — turquoise delete buttons",
+      "version": "0",
+      "date": "2026-12-19",
+      "note": "Before the colour fix: Regions (Delete), New order with one item (Remove item), admin page details (Void a payment), admin Security (Remove authenticator). ar/en × 360/390.",
+      "images": [
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-360-admin-security.png",
+          "title": "before ar 360 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-360-admin-tenant.png",
+          "title": "before ar 360 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-360-order-new.png",
+          "title": "before ar 360 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-360-regions.png",
+          "title": "before ar 360 regions"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-390-admin-security.png",
+          "title": "before ar 390 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-390-admin-tenant.png",
+          "title": "before ar 390 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-390-order-new.png",
+          "title": "before ar 390 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-ar-390-regions.png",
+          "title": "before ar 390 regions"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-360-admin-security.png",
+          "title": "before en 360 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-360-admin-tenant.png",
+          "title": "before en 360 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-360-order-new.png",
+          "title": "before en 360 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-360-regions.png",
+          "title": "before en 360 regions"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-390-admin-security.png",
+          "title": "before en 390 admin security"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-390-admin-tenant.png",
+          "title": "before en 390 admin tenant"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-390-order-new.png",
+          "title": "before en 390 order new"
+        },
+        {
+          "path": "img/delete-buttons-in-red--before-turquoise-delete-buttons--0/before-en-390-regions.png",
+          "title": "before en 390 regions"
+        }
+      ]
     }
   ]
 }
