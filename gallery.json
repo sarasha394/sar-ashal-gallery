@@ -2581,6 +2581,48 @@
           "title": "after en 390 regions"
         }
       ]
+    },
+    {
+      "id": "delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2",
+      "screen": "Delete buttons in red",
+      "task": "After — close-ups: Void and Empty the demo page (not committed)",
+      "version": "2",
+      "date": "2026-12-19",
+      "note": "Void a payment (sample page Sara Store) and the Empty this demo page confirm button (sample page Lux Looks, set to demo in the demo browser tab only, view-only support session, copy built but download refused by the browser, name typed; the button was not pressed). The Void before is in the Before section (admin-tenant shots). No before exists for the empty button: it shows only in this state, and making one would mean reverting the code.",
+      "images": [
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-ar-360-admin-demo-empty.png",
+          "title": "after ar 360 admin demo empty"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-ar-360-admin-void.png",
+          "title": "after ar 360 admin void"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-ar-390-admin-demo-empty.png",
+          "title": "after ar 390 admin demo empty"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-ar-390-admin-void.png",
+          "title": "after ar 390 admin void"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-en-360-admin-demo-empty.png",
+          "title": "after en 360 admin demo empty"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-en-360-admin-void.png",
+          "title": "after en 360 admin void"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-en-390-admin-demo-empty.png",
+          "title": "after en 390 admin demo empty"
+        },
+        {
+          "path": "img/delete-buttons-in-red--after-close-ups-void-and-empty-the-demo-page-not-committed--2/after-en-390-admin-void.png",
+          "title": "after en 390 admin void"
+        }
+      ]
     }
   ]
 }
