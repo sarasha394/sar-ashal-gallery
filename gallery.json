@@ -2623,6 +2623,176 @@
           "title": "after en 390 admin void"
         }
       ]
+    },
+    {
+      "id": "staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1",
+      "screen": "Staging features",
+      "task": "Integrated into design – pre-merge review (merge not committed)",
+      "version": "1",
+      "date": "2026-12-19",
+      "note": "Staging's D-187/D-188 parts inside design's look, ar/en at 360/390, made-up demo data in one browser tab. Nothing was discarded, deleted, linked or confirmed: each confirmation box was opened, shot and cancelled. 01 saved items, a line per file with the red «Discard all items of this file»; 02 that file's confirmation; 03 the open list: single-item «Not needed» (neutral) and the red «Not needed: all»; 04 the discard-all confirmation; 05 Linking with «Confirm all green links»; 06 its confirmation (green box); 07 the wrong-chat card (a made-up GSH chat under Orders chat); 08 GSH page: the complement group confirmed automatically, note above the redesigned list; 09 review emails: marketing emails with the red «Delete them»; 10 its confirmation. Known: the red text buttons sit about 16 px in from the text edge (not fixed, waiting for Karim).",
+      "images": [
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-01-wa-saved-items-files.png",
+          "title": "merge ar 360 01 wa saved items files"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-02-wa-discard-file-confirm.png",
+          "title": "merge ar 360 02 wa discard file confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-03-wa-saved-items-open-single-discard.png",
+          "title": "merge ar 360 03 wa saved items open single discard"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-04-wa-discard-all-confirm.png",
+          "title": "merge ar 360 04 wa discard all confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-05-wa-links-confirm-all-green.png",
+          "title": "merge ar 360 05 wa links confirm all green"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-06-wa-links-confirm-all-green-ask.png",
+          "title": "merge ar 360 06 wa links confirm all green ask"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-07-wa-wrong-chat.png",
+          "title": "merge ar 360 07 wa wrong chat"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-08-email-complement-auto-confirmed.png",
+          "title": "merge ar 360 08 email complement auto confirmed"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-09-email-marketing-delete.png",
+          "title": "merge ar 360 09 email marketing delete"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-360-10-email-marketing-delete-confirm.png",
+          "title": "merge ar 360 10 email marketing delete confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-01-wa-saved-items-files.png",
+          "title": "merge ar 390 01 wa saved items files"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-02-wa-discard-file-confirm.png",
+          "title": "merge ar 390 02 wa discard file confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-03-wa-saved-items-open-single-discard.png",
+          "title": "merge ar 390 03 wa saved items open single discard"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-04-wa-discard-all-confirm.png",
+          "title": "merge ar 390 04 wa discard all confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-05-wa-links-confirm-all-green.png",
+          "title": "merge ar 390 05 wa links confirm all green"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-06-wa-links-confirm-all-green-ask.png",
+          "title": "merge ar 390 06 wa links confirm all green ask"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-07-wa-wrong-chat.png",
+          "title": "merge ar 390 07 wa wrong chat"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-08-email-complement-auto-confirmed.png",
+          "title": "merge ar 390 08 email complement auto confirmed"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-09-email-marketing-delete.png",
+          "title": "merge ar 390 09 email marketing delete"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-ar-390-10-email-marketing-delete-confirm.png",
+          "title": "merge ar 390 10 email marketing delete confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-01-wa-saved-items-files.png",
+          "title": "merge en 360 01 wa saved items files"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-02-wa-discard-file-confirm.png",
+          "title": "merge en 360 02 wa discard file confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-03-wa-saved-items-open-single-discard.png",
+          "title": "merge en 360 03 wa saved items open single discard"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-04-wa-discard-all-confirm.png",
+          "title": "merge en 360 04 wa discard all confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-05-wa-links-confirm-all-green.png",
+          "title": "merge en 360 05 wa links confirm all green"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-06-wa-links-confirm-all-green-ask.png",
+          "title": "merge en 360 06 wa links confirm all green ask"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-07-wa-wrong-chat.png",
+          "title": "merge en 360 07 wa wrong chat"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-08-email-complement-auto-confirmed.png",
+          "title": "merge en 360 08 email complement auto confirmed"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-09-email-marketing-delete.png",
+          "title": "merge en 360 09 email marketing delete"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-360-10-email-marketing-delete-confirm.png",
+          "title": "merge en 360 10 email marketing delete confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-01-wa-saved-items-files.png",
+          "title": "merge en 390 01 wa saved items files"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-02-wa-discard-file-confirm.png",
+          "title": "merge en 390 02 wa discard file confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-03-wa-saved-items-open-single-discard.png",
+          "title": "merge en 390 03 wa saved items open single discard"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-04-wa-discard-all-confirm.png",
+          "title": "merge en 390 04 wa discard all confirm"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-05-wa-links-confirm-all-green.png",
+          "title": "merge en 390 05 wa links confirm all green"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-06-wa-links-confirm-all-green-ask.png",
+          "title": "merge en 390 06 wa links confirm all green ask"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-07-wa-wrong-chat.png",
+          "title": "merge en 390 07 wa wrong chat"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-08-email-complement-auto-confirmed.png",
+          "title": "merge en 390 08 email complement auto confirmed"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-09-email-marketing-delete.png",
+          "title": "merge en 390 09 email marketing delete"
+        },
+        {
+          "path": "img/staging-features--integrated-into-design-pre-merge-review-merge-not-committed--1/merge-en-390-10-email-marketing-delete-confirm.png",
+          "title": "merge en 390 10 email marketing delete confirm"
+        }
+      ]
     }
   ]
 }
